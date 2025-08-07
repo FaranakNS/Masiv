@@ -4,9 +4,8 @@ import axios from "axios";
 import { Canvas } from "@react-three/fiber";
 
 // API Base URL: Uses .env if available, otherwise defaults to your AWS backend
-const API_BASE_URL =
-  "http://masiv.us-east-2.elasticbeanstalk.com/api/buildings/";
-
+// In App.js (or wherever)
+const API_BASE_URL = "http://127.0.0.1:5000";
 function Building({ building, onClick, highlighted }) {
   const shape = React.useMemo(() => {
     const s = new THREE.Shape();
